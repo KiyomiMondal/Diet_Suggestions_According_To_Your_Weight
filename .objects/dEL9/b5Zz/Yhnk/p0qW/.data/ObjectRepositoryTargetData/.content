@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OfHskk4fS0mlCfyojd0-Tw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eatthismuch.com" DesignTimeRectangle="11, 141, 1897, 152" ElementType="Container" FuzzySelectorArgument="&lt;webctrl tag='NAV' type='' class='svelte-14hnnoo' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Supported Diets&amp;#xA;Pricing&amp;#xA;For Professionals&amp;#xA;Sign Up&amp;#xA;Already a member? Sign in' /&gt;" Guid="4c566ad0-1c64-4303-8de6-4ec8ce52ea63" ScopeSelectorArgument="&lt;html app='chrome.exe' title='The Automatic Meal Planner - Eat This Much' /&gt;" SearchSteps="FuzzySelector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="980490fb3a6b2d467e89425c5a3ad983.png" xmlns="">0fNJ09h8mmUiCD56W_yloiQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="uqcH5w9_jE-9dCt9lWXgdA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eatthismuch.com" CVScreenId="bb9bc1e6-ff7f-4a57-9336-0a660d8d3133" CvElementArea="859, 936, 199, 64" CvTextArea="909, 959, 99, 21" CvTextArgument="Generate" CvType="Button" DesignTimeRectangle="862, 937, 195, 60" ElementType="Button" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='submit' /&gt;" Guid="ec328f72-ad8b-46b1-976d-1ad015cb95d8" ScopeSelectorArgument="&lt;html app='chrome.exe' title='The Automatic Meal Planner - Eat This Much' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bb9bc1e6-ff7f-4a57-9336-0a660d8d3133" CvTextArea="704, 888, 508, 19" CvTextArgument="Want to set specific macro targets? Create a free account!" CvType="Text" DesignTimeRectangle="707, 884, 505, 26" FuzzySelectorArgument="&lt;webctrl tag='SMALL' type='' class='' aaname='Want to set specific macro targets? ' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Want to set specific macro targets? Create a free account!' /&gt;" Guid="70bf2141-383b-4d8e-b542-48443b5d459c" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f527a271d8c288b118cbcde3e165ed06.png" xmlns="">0Y_tMF5FOHkqfZLtJ2vBJ7w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

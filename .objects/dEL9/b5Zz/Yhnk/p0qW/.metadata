@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Supported DietsPricingF…",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "p0qWeSR8hkm5tpdTF2TnOw",
+  "Reference": "vuFvMMLGk0iUvAZlLbvkEw/p0qWeSR8hkm5tpdTF2TnOw",
+  "ParentRef": "vuFvMMLGk0iUvAZlLbvkEw/YhnkIBZkO0myGsARz8CPCg",
+  "Created": "2025-07-30T15:47:07.6584866Z",
+  "Updated": "2025-07-30T15:47:07.6584866Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

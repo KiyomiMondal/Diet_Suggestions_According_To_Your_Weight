@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="c91TZDENNkipMYaiQX6fLw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eatthismuch.com" CVScreenId="cf9beb5d-3aec-45fb-ad82-89c50480704a" CvElementArea="905, 568, 89, 63" CvType="InputBox" DesignTimeRectangle="908, 569, 84, 60" ElementType="InputBox" FuzzySelectorArgument="&lt;webctrl tag='INPUT' type='number' class='svelte-1usyn2z' aaname='' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="3fda6df2-6b2d-4d87-9587-b647836b9b88" ScopeSelectorArgument="&lt;html app='chrome.exe' title='The Automatic Meal Planner - Eat This Much' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="cf9beb5d-3aec-45fb-ad82-89c50480704a" CvElementArea="723, 365, 232, 171" CvTextArea="759, 492, 157, 22" CvTextArgument="Mediterranean" CvType="Button" DesignTimeRectangle="724, 368, 230, 165" FuzzySelectorArgument="&lt;webctrl aaname=' ' type='' tag='SPAN' class='preset _interaction_ke0fx_1 svelte-1gki2rv' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Mediterranean' /&gt;" Guid="99d21e2b-6c90-4d84-b060-2d2d1bf25edf" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="9a554a42789b0492fd7c9a3963aa08d6.png" xmlns="">0HioBl-5WdUKyf7Ti0xjxXw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

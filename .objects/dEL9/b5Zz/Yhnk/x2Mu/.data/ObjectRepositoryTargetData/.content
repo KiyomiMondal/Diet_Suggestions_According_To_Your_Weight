@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UkHh0WJqjU-eMYcnsMhKrg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eatthismuch.com" CVScreenId="f909c8aa-14ef-4841-8186-a9744ea3254e" CvElementArea="181, 76, 1319, 55" CvType="InputBox" DesignTimeRectangle="181, 76, 1319, 55" ElementType="InputBox" Guid="296f8692-2373-4bfa-94f3-01ff3e23f4cf" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='The Automatic Meal Planner - Eat This Much - Google Chrome' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" Visibility="Interactive" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="f909c8aa-14ef-4841-8186-a9744ea3254e" CvElementArea="181, 76, 1319, 55" CvType="InputBox" DesignTimeRectangle="246, 87, 1187, 37" ElementType="InputBox" FuzzySelectorArgument="&lt;ctrl name='The Automatic Meal Planner - Eat This Much - Google Chrome' role='pane' matching:name='fuzzy' fuzzylevel:name='0.0' /&gt;&lt;ctrl name='Address and search bar' role='editable text' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="c143e720-3920-453a-8d46-1d1f998a885e" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="36e41ca1b11a2622211286da59e3ed01.png" xmlns="">00HtqBJz6IE6mn2qSOGS5Fg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">MouseScroll</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

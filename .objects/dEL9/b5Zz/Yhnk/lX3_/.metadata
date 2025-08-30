@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Mediterranean",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "lX3_y9umXUGr9BuhG4wqKQ",
+  "Reference": "vuFvMMLGk0iUvAZlLbvkEw/lX3_y9umXUGr9BuhG4wqKQ",
+  "ParentRef": "vuFvMMLGk0iUvAZlLbvkEw/YhnkIBZkO0myGsARz8CPCg",
+  "Created": "2025-07-30T15:49:06.4105047Z",
+  "Updated": "2025-07-30T15:49:06.4105047Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.12.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.6.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
